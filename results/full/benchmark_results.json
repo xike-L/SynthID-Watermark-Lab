@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "mode": "full",
+    "main_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "cross_model": "gpt2-medium",
+    "device": "cuda",
+    "num_prompts": 45,
+    "elapsed_sec": 835.36
+  },
+  "in_domain": {
+    "detectors": {
+      "KGW (delta=2.0)": {
+        "auroc": 1.0,
+        "tpr_at_1fpr": 1.0,
+        "tpr_at_5fpr": 1.0,
+        "best_f1": 1.0,
+        "best_threshold": 3.315639312755171,
+        "wm_mean": 8.415011362525565,
+        "unwm_mean": 0.05482749895888968,
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2608695652173913,
+          0.34782608695652173,
+          0.6521739130434783,
+          0.782608695652174,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.043478260869565216,
+          0.7391304347826086,
+          0.8260869565217391,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "SynthID (Mean)": {
+        "auroc": 1.0,
+        "tpr_at_1fpr": 1.0,
+        "tpr_at_5fpr": 1.0,
+        "best_f1": 1.0,
+        "best_threshold": 5.906961187970538,
+        "wm_mean": 12.069676408551066,
+        "unwm_mean": -0.2156507345306605,
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.043478260869565216,
+          1.0,
+          1.0
+        ]
+      },
+      "SynthID (Weighted)": {
+        "auroc": 1.0,
+        "tpr_at_1fpr": 1.0,
+        "tpr_at_5fpr": 1.0,
+        "best_f1": 1.0,
+        "best_threshold": 7.255568971899498,
+        "wm_mean": 13.027728891877166,
+        "unwm_mean": -0.17556680209704675,
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.043478260869565216,
+          1.0,
+          1.0
+        ]
+      },
+      "SynthID (Bayesian)": {
+        "auroc": 1.0,
+        "tpr_at_1fpr": 1.0,
+        "tpr_at_5fpr": 1.0,
+        "best_f1": 1.0,
+        "best_threshold": 0.998336136341095,
+        "wm_mean": 0.9999273730360944,
+        "unwm_mean": 0.0005268622825915298,
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.8695652173913043,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "quality": {
+      "Unwatermarked": {
+        "mean_ppl": 24.37969451624885,
+        "median_ppl": 21.861884612168115,
+        "distinct_2": 0.9243277048155097,
+        "distinct_3": 0.9930719571720988
+      },
+      "KGW (delta=2.0)": {
+        "mean_ppl": 28.305397372332042,
+        "median_ppl": 26.29360445997719,
+        "distinct_2": 0.9236012046283087,
+        "distinct_3": 0.9932950191570882
+      },
+      "SynthID-Text": {
+        "mean_ppl": 22.737735008041952,
+        "median_ppl": 21.560403876598063,
+        "distinct_2": 0.9144542772861357,
+        "distinct_3": 0.9892120075046904
+      }
+    }
+  },
+  "generalization": {
+    "length_scaling": {
+      "lengths": [
+        30,
+        60,
+        100,
+        140,
+        180
+      ],
+      "auroc": {
+        "KGW (delta=2.0)": [
+          0.9725897920604915,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "SynthID (Mean)": [
+          0.9546313799621927,
+          0.9962192816635161,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "SynthID (Weighted)": [
+          0.9640831758034026,
+          0.998109640831758,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "SynthID (Bayesian)": [
+          0.9603024574669187,
+          0.998109640831758,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "cross_eval": {
+      "Science & Tech": {
+        "KGW (delta=2.0)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Mean)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Weighted)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Bayesian)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        }
+      },
+      "Open Q&A": {
+        "KGW (delta=2.0)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Mean)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Weighted)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Bayesian)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        }
+      },
+      "Creative & Narrative": {
+        "KGW (delta=2.0)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Mean)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Weighted)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Bayesian)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        }
+      },
+      "Cross-Model\n(gpt2-medium)": {
+        "KGW (delta=2.0)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Mean)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Weighted)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        },
+        "SynthID (Bayesian)": {
+          "auroc": 1.0,
+          "tpr_at_1fpr": 1.0
+        }
+      }
+    }
+  },
+  "robustness": {
+    "deletion": {
+      "ratios": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ],
+      "auroc": {
+        "KGW (delta=2.0)": [
+          1.0,
+          1.0,
+          1.0,
+          0.996219281663516,
+          0.9924385633270322
+        ],
+        "SynthID (Mean)": [
+          1.0,
+          1.0,
+          1.0,
+          0.9716446124763705,
+          0.8525519848771266
+        ],
+        "SynthID (Weighted)": [
+          1.0,
+          1.0,
+          1.0,
+          0.9943289224952742,
+          0.8544423440453687
+        ],
+        "SynthID (Bayesian)": [
+          1.0,
+          1.0,
+          1.0,
+          0.9829867674858224,
+          0.9395085066162572
+        ]
+      }
+    },
+    "substitution": {
+      "ratios": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ],
+      "auroc": {
+        "KGW (delta=2.0)": [
+          1.0,
+          1.0,
+          1.0,
+          0.9924385633270321,
+          0.9886578449905482
+        ],
+        "SynthID (Mean)": [
+          1.0,
+          1.0,
+          0.9962192816635161,
+          0.9886578449905482,
+          0.826086956521739
+        ],
+        "SynthID (Weighted)": [
+          1.0,
+          1.0,
+          1.0,
+          0.9924385633270321,
+          0.8771266540642723
+        ],
+        "SynthID (Bayesian)": [
+          1.0,
+          1.0,
+          1.0,
+          0.9924385633270322,
+          0.8412098298676749
+        ]
+      }
+    },
+    "semantic_attacks": {
+      "Copy-Paste (50%)": {
+        "KGW (delta=2.0)": {
+          "auroc": 0.9899999999999999,
+          "tpr_at_1fpr": 0.9
+        },
+        "SynthID (Mean)": {
+          "auroc": 0.975,
+          "tpr_at_1fpr": 0.95
+        },
+        "SynthID (Weighted)": {
+          "auroc": 0.975,
+          "tpr_at_1fpr": 0.95
+        },
+        "SynthID (Bayesian)": {
+          "auroc": 0.9775,
+          "tpr_at_1fpr": 0.9
+        }
+      },
+      "Copy-Paste (30%)": {
+        "KGW (delta=2.0)": {
+          "auroc": 0.9287500000000001,
+          "tpr_at_1fpr": 0.8
+        },
+        "SynthID (Mean)": {
+          "auroc": 0.88,
+          "tpr_at_1fpr": 0.8
+        },
+        "SynthID (Weighted)": {
+          "auroc": 0.885,
+          "tpr_at_1fpr": 0.8
+        },
+        "SynthID (Bayesian)": {
+          "auroc": 0.87,
+          "tpr_at_1fpr": 0.7
+        }
+      },
+      "LLM Paraphrase": {
+        "KGW (delta=2.0)": {
+          "auroc": 0.58,
+          "tpr_at_1fpr": 0.2
+        },
+        "SynthID (Mean)": {
+          "auroc": 0.6625,
+          "tpr_at_1fpr": 0.35
+        },
+        "SynthID (Weighted)": {
+          "auroc": 0.6300000000000001,
+          "tpr_at_1fpr": 0.25
+        },
+        "SynthID (Bayesian)": {
+          "auroc": 0.7124999999999999,
+          "tpr_at_1fpr": 0.1
+        }
+      }
+    }
+  },
+  "ablation": {
+    "depth_m": {
+      "values": [
+        1,
+        5,
+        10,
+        20,
+        30
+      ],
+      "weighted_auroc": [
+        0.9930555555555556,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "weighted_tpr1": [
+        0.9583333333333334,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "num_leaves": {
+      "values": [
+        2,
+        3,
+        4
+      ],
+      "auroc": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ppl": [
+        20.83312084798281,
+        42.46164856786269,
+        65.9126796973286
+      ]
+    },
+    "ngram_len": {
+      "values": [
+        2,
+        3,
+        5
+      ],
+      "clean_auroc": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sub20_auroc": [
+        1.0,
+        1.0,
+        0.9913194444444444
+      ]
+    },
+    "per_layer_g_means": {
+      "watermarked": [
+        0.6449184262234232,
+        0.6569092895673669,
+        0.6353894057481185,
+        0.6406078416368236,
+        0.6307227248730867,
+        0.6230759309685748,
+        0.6149384871773098,
+        0.6061869626459868,
+        0.6011008698007335,
+        0.6125040935433429,
+        0.5931025665739308,
+        0.593038435863412,
+        0.5832310189371523,
+        0.583997870269029,
+        0.5822392546612284,
+        0.5836644328158834,
+        0.5728496105774589,
+        0.556564819553624,
+        0.5740570685137873,
+        0.5428000818128171,
+        0.5660860059054001,
+        0.5649015385171642,
+        0.5509359810663306,
+        0.5497881057469741,
+        0.5480370106904403,
+        0.5344941939996637,
+        0.5378337528394617,
+        0.5356888848802318,
+        0.5290065368880397,
+        0.5466073919897494
+      ],
+      "unwatermarked": [
+        0.49233478826025256,
+        0.5039499687111896,
+        0.4872520773307137,
+        0.4951436752858369,
+        0.4967972960161126,
+        0.5052119584187217,
+        0.4968762423681176,
+        0.496774989625682,
+        0.5098077356815338,
+        0.50371536742086,
+        0.4982692871404731,
+        0.498574725959612,
+        0.4963763420996459,
+        0.5080080926418304,
+        0.49959008201308874,
+        0.49456224882084393,
+        0.49917113521824713,
+        0.5004895407220592,
+        0.5012541452179784,
+        0.492111104985942,
+        0.5059351467567942,
+        0.4927291818287062,
+        0.5013618404450624,
+        0.503397814605547,
+        0.4975442795649819,
+        0.48953929802645807,
+        0.4952096278252809,
+        0.4954497347707334,
+        0.507033760132997,
+        0.49276723161987634
+      ]
+    }
+  },
+  "sample_outputs": [
+    {
+      "prompt": "Explain how public-key cryptography enables secure communication over an untrusted internet.",
+      "unwatermarked": "Public-Key Cryptography is widely used to enable secure communication over the internet because it allows two parties who have not previously met or exchanged keys to establish a shared secret key securely. This process ensures that any data sent between them can be encrypted and decrypted only by those intended recipients, even if they remain separate.\n\nHow does this work?\n\n1. **Key Pair Generation**: Alice generates two keys: a private key (a random number) and a public key (which is computed using her private key). Typically, Bob receives one copy of Alice's public key while keeping its corresponding private key with Alice herself.\n\n2. **Encryption Process**: When Alice wants to send a message \\(M\\) (e.g., a document), she encrypts it using Bob’s public key. The encryption process is mathematically based on their chosen asymmetric pair of keys; using the right algorithm known solely to both the sender and",
+      "kgw": "Public key encryption allows two people or devices to exchange content securely even if they haven't established a shared secret previously. Here’s a clear explanation of how it works and the benefits for securely communicating over the Internet:\n\n### Public-Key Cryptography\n\n#### Why Use it?\n- *Security for Key Distribution*: Without knowing each party's unique private key beforehand (through some secure protocol), sending keys through encrypted channels is inefficient.\n  \n\\[ \\boxed{\\text{Public key encryption helps ensure that anyone can send you messages without knowing your private key because only your secret private key can decrypt a message from your real public key}.} \\]\n\n### Basic Assumption: Alice Wants Privacy\nImagine someone named Alice wants to send Bob a message in a public environment.\n\n#### Alice Generates a Pair of Keys:\n1. **public key:** This key lets her encrypt a message.\n   \n   > This \"key\" does not",
+      "synthid": "Public-key encryption and its associated digital signatures allow for the secure exchange of information between two parties without fearing that third parties may intercept or tamper with it. This method hinges on the concept known as key pairs - one set is kept secret (private), and another set is published (public). Here's how it works:\n\n1. **Key Pairs**: Each party generates an asymmetric pair - a private key kept secret and a public key used for encrypting messages.\n\n2. **Signing Messages**: The sender uses their private key to sign each message sent to them. No interceptor can decrypt this signature due to the use of the corresponding public key provided from the recipient.\n\n3. **Encryption & Transmission**: Insecure transmission occurs when the actual plaintext isn't shared unless they have previously established a trusted connection.\n\n4. **Secure Authentication and Key Distribution**:\n    - Two parties negotiate using their public keys without"
+    }
+  ]
+}

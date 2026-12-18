@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Model weights, caches & large outputs
+*.pt
+*.pth
+*.bin
+*.safetensors
+.cache/
+huggingface_cache/
+
+# Experiment raw dumps (keep curated figures/tables if desired)
+outputs/
+results/raw/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
